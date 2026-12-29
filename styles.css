@@ -1,4 +1,7 @@
 /* Catalyst Ventures website. Colours, type and spacing follow the Catalyst design system. */
+@font-face{font-family:"Schibsted Grotesk";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/schibsted-grotesk-400.woff2") format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/schibsted-grotesk-500.woff2") format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-style:normal;font-weight:800;font-display:swap;src:url("fonts/schibsted-grotesk-800.woff2") format("woff2")}
 :root{
   --midnight:#0a1640; --blue:#1f5bff; --light-blue:#5e93ff; --steel:#56618a; --mist:#ecf0fa; --white:#fff;
   --line:#d5dcee; --line-dark:#3a4a85; --soft:#e3e9fa; --soft-2:#c3cdeb;
@@ -72,6 +75,8 @@ section{padding:var(--section) 0}
 .areas p{margin-top:10px;color:var(--steel)}
 .areas a{display:inline-block;margin-top:8px;padding:10px 0;font-weight:500}
 
+.areas>.areas__more{display:flex;align-items:center;border-top:0}
+.areas .areas__more a{margin:0;padding:0 22px;display:inline-flex}
 .rows{border-top:2px solid var(--midnight)}
 .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 48px;padding:26px 0;border-bottom:1px solid var(--line)}
 .row p{color:var(--steel)}
@@ -83,7 +88,7 @@ section{padding:var(--section) 0}
 .includes{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
 .includes li{padding:9px 0;border-bottom:1px solid var(--line);break-inside:avoid}
 
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .stats strong{display:block;font-size:clamp(44px,5.4vw,68px);line-height:1;letter-spacing:-.04em;font-weight:800;color:var(--blue)}
 .stats span{display:block;margin-top:10px;color:var(--steel)}
 
@@ -154,7 +159,7 @@ legend{padding:0;margin-bottom:12px;font-size:25px;font-weight:800;letter-spacin
 }
 @media(max-width:760px){
   .two,.areas,.areas--3,.service,.row,.form__row{grid-template-columns:minmax(0,1fr)}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:minmax(0,1fr)}
   .story{grid-template-columns:minmax(0,1fr)}
   .foot__cols{grid-template-columns:repeat(2,minmax(0,1fr))}
   .foot__cols>:first-child{grid-column:1/-1}
